@@ -63,10 +63,11 @@ The team's Power BI dashboard consists of four report pages:
 
 | Folder / File | Description |
 |---|---|
-| README.md | Project overview, individual contributions, skills and key highlights. |
-| [dashboards/](dashboards/) | Approved or sanitized dashboard previews demonstrating Power BI reporting capabilities. |
-| [documentation/](documentation/) | Anonymized project summaries, analytical methodology and business recommendations. |
-| [data/](data/) | Data structure documentation and confidentiality information. |
+| [README.md](README.md) | Project overview, individual contributions, skills and key highlights. |
+| [dashboard/](dashboard/) | Power BI dashboard screenshots, DAX measures and dashboard documentation. |
+| [data/](data/) | Data dictionary, data preparation methodology and quality assurance documentation. |
+| [analysis/](analysis/) | Analytical methodology, KPI calculations and performance measurement techniques. |
+| [documentation/](documentation/) | Business findings, evidence-based recommendations and implementation roadmap. |
 
 Original client datasets and confidential Power BI source files are intentionally excluded.
 
